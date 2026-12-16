@@ -1,0 +1,19 @@
+{
+  // Format with Prettier on every save
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // Lint with Oxlint (the project's linter), including the type-aware rules, and apply safe fixes on save
+  "oxc.enable.oxlint": true,
+  "oxc.typeAware": true,
+  "oxc.enable.oxfmt": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.oxc": "always"
+  },
+
+  // The project has no ESLint configuration
+  "eslint.enable": false
+}
